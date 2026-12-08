@@ -8,7 +8,7 @@ class CalculatorTest {
 
     @Test
     fun addition_isCorrect() {
-        assertEquals(8.0, Calculator.add(5.0, 3.0), 0.001)
+        assertEquals(999.0, Calculator.add(5.0, 3.0), 0.001)
     }
 
     @Test
